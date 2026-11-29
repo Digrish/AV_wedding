@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  
+  line-height: 1.5;
+  background-color: rgb(19,79,92);
+  color: #ffffff;
+  width: 100%;
+}
+
+/* Kontener na telefon: ma marginesy wewnętrzne po bokach */
+.container {
+  width: 100%;
+  padding: 16px;
+  display: flex;
+  flex-direction: column; /* Elementy jeden pod drugim */
+  gap: 16px;
+}
+
+.introduction{
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+#header {
+  background: #07252c;
+  color: #ffffffc5;
+  padding: 16px;
+  text-align: center;
+  height: 10vh;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  
+}
+#footer{
+  background: #07252c;
+  color: #ffffffc5;
+  padding-top: 6px;
+  text-align: center;
+  height: 5vh;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  width:100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+
+}
+.card {
+  background: #cfc1c148;
+  padding: 10px;
+  border-radius: 12px;
+  width: 49%;
+  height:fit-content;
+  margin-top: 50%;
+}
+
+#polish_lang{
+
+    float: left;
+}
+
+#french_lang{
+
+    float: right;
+}
+
+
+/* Dopiero na końcu: dostosowanie pod tablet/komputer (powyżej 768px) */
+@media (min-width: 768px) {
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    flex-direction: row; /* Na dużym ekranie obok siebie */
+  }
+}
